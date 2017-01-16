@@ -22,3 +22,5 @@ Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente
 <p>I1. Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di programmazione.</p>
 <p>I2. Tutti i dati verranno salvati nei file.</p>
 <p>I3. La prima volta bisogna registrarsi inserendo una email e una password.</p>
+
+##<b>Architettura</b>
