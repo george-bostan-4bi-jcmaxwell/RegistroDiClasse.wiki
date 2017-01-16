@@ -20,4 +20,6 @@ E6. I professori possono vedere i voti di tutti gli studenti. In rosso verranno 
 
 Specifiche INTERNE
 I1. Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di programmazione.
+I2. Tutti i dati verranno salvati nei file.
+I3. La prima volta bisogna registrarsi inserendo una email e una password.
 
