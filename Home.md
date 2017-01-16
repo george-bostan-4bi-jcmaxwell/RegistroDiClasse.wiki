@@ -6,8 +6,8 @@ Versione 2 avrà autenticazione con PASSWORD dell'utente
 Versione 3 (Opzionale) offrirà una interfaccia grafica.
 
 <b>Domande ulteriori per il cliente</b>
-D1. Quanti utenti possono accedere al registro contemporaneamente? 
-Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente alla volta potrà accedere al registro.
+<p>D1. Quanti utenti possono accedere al registro contemporaneamente? 
+Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente alla volta potrà accedere al registro.</p>
 
 Specifiche ESTERNE
 E1. Registro Elettronico deve memorizzare in maniera non volatile le votazioni di ogni studente per ogni materia.
