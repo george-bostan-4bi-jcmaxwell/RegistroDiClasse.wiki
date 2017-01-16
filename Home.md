@@ -5,7 +5,7 @@ Versione 1 avrà interfaccia utente da linea di comando
 Versione 2 avrà autenticazione con PASSWORD dell'utente
 Versione 3 (Opzionale) offrirà una interfaccia grafica.
 
-Domande ulteriori per il cliente
+<b>Domande ulteriori per il cliente</b>
 D1. Quanti utenti possono accedere al registro contemporaneamente? 
 Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente alla volta potrà accedere al registro.
 
