@@ -23,3 +23,4 @@ I1. Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di pro
 I2. Tutti i dati verranno salvati nei file.
 I3. La prima volta bisogna registrarsi inserendo una email e una password.
 
+Architettura
