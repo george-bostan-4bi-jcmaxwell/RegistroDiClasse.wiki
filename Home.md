@@ -9,18 +9,16 @@ Versione 3 (Opzionale) offrirà una interfaccia grafica.
 <p>D1. Quanti utenti possono accedere al registro contemporaneamente? 
 Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente alla volta potrà accedere al registro.</p>
 
-Specifiche ESTERNE
-E1. Registro Elettronico deve memorizzare in maniera non volatile le votazioni di ogni studente per ogni materia.
-E2. La prima volta che si accede si deve fare la registrazione.
-E3. Ci sono due categorie di utenti: studenti e professori.
-E4. Non si può accedere da più computer contemporaneamente.
-E5. Gli studenti per ogni materia hanno una casella che se cliccata mostra tutti i voti di quella materia. in fondo viene mostrata la media dei voti in rosso se è a rischio bocciatura mentre in verde se supera il 6.
-E6. I professori possono vedere i voti di tutti gli studenti. In rosso verranno mostrati i voti negativi.
+##<b>Specifiche ESTERNE</b>
+<p>E1. Registro Elettronico deve memorizzare in maniera non volatile le votazioni di ogni studente per ogni materia.</p>
+<p>E2. La prima volta che si accede si deve fare la registrazione.</p>
+<p>E3. Ci sono due categorie di utenti: studenti e professori.</p>
+<p>E4. Non si può accedere da più computer contemporaneamente.</p>
+<p>E5. Gli studenti per ogni materia hanno una casella che se cliccata mostra tutti i voti di quella materia. in fondo viene mostrata la media dei voti in rosso se è a rischio bocciatura mentre in verde se supera il 6.</p>
+<p>E6. I professori possono vedere i voti di tutti gli studenti. In rosso verranno mostrati i voti negativi.</p>
 
 
-Specifiche INTERNE
-I1. Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di programmazione.
-I2. Tutti i dati verranno salvati nei file.
-I3. La prima volta bisogna registrarsi inserendo una email e una password.
-
-Architettura
+##<b>Specifiche INTERNE</b>
+<p>I1. Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di programmazione.</p>
+<p>I2. Tutti i dati verranno salvati nei file.</p>
+<p>I3. La prima volta bisogna registrarsi inserendo una email e una password.</p>
