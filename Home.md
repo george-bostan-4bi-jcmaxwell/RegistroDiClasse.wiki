@@ -11,6 +11,12 @@ Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente
 
 Specifiche ESTERNE
 E1. Registro Elettronico deve memorizzare in maniera non volatile le votazioni di ogni studente per ogni materia.
+E2. La prima volta che si accede si deve fare la registrazione.
+E3. Ci sono due categorie di utenti: studenti e professori.
+E4. Non si può accedere da più computer contemporaneamente.
+E5. Gli studenti per ogni materia hanno una casella che se cliccata mostra tutti i voti di quella materia. in fondo viene mostrata la media dei voti in rosso se è a rischio bocciatura mentre in verde se supera il 6.
+E6. I professori possono vedere i voti di tutti gli studenti. In rosso verranno mostrati i voti negativi.
+
 
 Specifiche INTERNE
 I1. Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di programmazione.
