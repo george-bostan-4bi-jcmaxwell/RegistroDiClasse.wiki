@@ -9,19 +9,6 @@ Versione 3 (Opzionale) offrirà una interfaccia grafica.
 <p>D1. Quanti utenti possono accedere al registro contemporaneamente? 
 Nella classe c'e' solo un computer da cui accedere al registro, quindi un utente alla volta potrà accedere al registro.</p>
 
-##<b>Specifiche ESTERNE</b>
-<p>E1. Registro Elettronico deve memorizzare in maniera non volatile le votazioni di ogni studente per ogni materia.</p>
-<p>E2. La prima volta che si accede si deve fare la registrazione attraverso.</p>
-<p>E3. Ci sono due categorie di utenti: studenti e professori.</p>
-<p>E4. Gli studenti per ogni materia hanno una casella che se cliccata mostra tutti i voti di quella materia. In fondo viene mostrata la media dei voti in rosso se è a rischio bocciatura mentre in verde se supera il 6.</p>
-<p>E5. I professori possono vedere i voti di tutti gli studenti. In rosso verranno mostrati i voti negativi. Possono aggiungere o togliere i voti.</p>
-
-
-##<b>Specifiche INTERNE</b>
-<p>I1. Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di programmazione.</p>
-<p>I2. Tutti i dati verranno salvati nei file.</p>
-<p>I3. La prima volta bisogna registrarsi inserendo un nickname.</p>
-
 
 ###<b> Architettura </b>
 <p>Il programma sarà suddiviso in 3 classi: la classe Voto, la classe RegistroProf, e la classe Studente. La classe Voto avrà come attributi il numero, di tipo float, mentre come metodi, il costruttore di nome Voto, setNumero che assegnerà il numero,di tipo float,e getNumero che richiederà il numero , di tipo float. Poi abbiamo la classe RegistroProf che avrà come attributi N, di tipo int, e un vettore di nome RegistroProf[]. Come metodi avremo il costruttore RegistroProf con parametro N, poi getN che richiederà il valore di N, poi InserisciVotoNominativo che inserirà il voto dello studente richiesto nel registro, con parametro voto , di tipo float, poi VisualizzaVotoNominativo che visualizzerà il voto dello studente richiesto nel registro, con parametro voto, di tipo float, poi InserisciMedia che farà la media dei voti dello studente richiesto, con parametro voto, di tipo float, poi VisualizzaMedia che visualizzerà la media dello studente richiesto, con parametro voto, di tipo float. la terza classe è Studente che avrà come attributo il nominativo di tipo string, poi i metodi saranno; costruttore Studente con parametro nominativo di tipo string, setNominativo che assegnerà il nominativo, con parametro nominativo di tipo string, poi getNominativo che richiederà il nominativo , di tipo string, poi VisualizzaVotoNominativo che visualizzerà il voto dello studente richiesto , con parametro voto ,di tipo float, e infine VisualizzaMedia che visualizzerà la media dello studente richiesto, con parametro voto, di tipo float.  </p>
